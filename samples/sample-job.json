@@ -1,0 +1,39 @@
+{
+  "business": {
+    "name": "Summit Coat Painting",
+    "phone": "(512) 555-0148",
+    "email": "hello@summitcoat.co",
+    "license": "TX-PC-40921"
+  },
+  "client": {
+    "name": "Dana Whitfield",
+    "address": "418 Maple Ave",
+    "phone": "(512) 555-0207"
+  },
+  "job": {
+    "title": "Interior repaint — living room & hall",
+    "description": "Repaint living room and hallway, walls and ceilings, two coats. Trim and two interior doors. Patch a few nail holes."
+  },
+  "settings": {
+    "tax_rate": 0.0825,
+    "markup_rate": 0.15,
+    "deposit_rate": 0.5,
+    "valid_days": 30,
+    "tax_base": "all"
+  },
+  "quote_seq": "1042",
+  "line_items": [
+    { "desc": "Surface prep — mask, drop cloths, patch & sand", "type": "labor", "qty": 6, "unit": "hr", "rate": 55 },
+    { "desc": "Wall painting — cut in & roll (first coat)", "type": "labor", "qty": 10, "unit": "hr", "rate": 55 },
+    { "desc": "Second coat — walls", "type": "labor", "qty": 6, "unit": "hr", "rate": 55 },
+    { "desc": "Ceiling paint & labor", "type": "labor", "qty": 4, "unit": "hr", "rate": 55 },
+    { "desc": "Trim & baseboard — brush finish", "type": "labor", "qty": 5, "unit": "hr", "rate": 60 },
+    { "desc": "Doors — sand, prime, finish", "type": "labor", "qty": 3, "unit": "door", "rate": 45 },
+    { "desc": "Premium interior paint", "type": "material", "qty": 5, "unit": "gal", "rate": 48 },
+    { "desc": "Drywall patch & texture", "type": "material", "qty": 1, "unit": "lot", "rate": 40 },
+    { "desc": "Rollers, tape, plastic, misc supplies", "type": "material", "qty": 1, "unit": "lot", "rate": 85 }
+  ],
+  "discount": { "label": "Repeat-client discount", "amount": 50 },
+  "terms": "A 50% deposit books the job and covers materials. Balance is due on completion once you've walked the work and you're happy. Estimate honored for 30 days.",
+  "notes": "Assumes furniture is moved to the center of each room before the crew arrives. Wall color to be confirmed before we buy paint."
+}
